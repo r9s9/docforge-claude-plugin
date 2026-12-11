@@ -187,10 +187,11 @@ unless you ask for the fix.
   reference rules.
 - `commands/`: the three workflow commands. Each one starts its workflow in
   the skill.
-- `evals/`, `.github/`: eval cases and CI. See [DEVELOPMENT.md](DEVELOPMENT.md).
 
 The code the skill runs is in
-[r9s9/docforge-toolkit](https://github.com/r9s9/docforge-toolkit).
+[r9s9/docforge-toolkit](https://github.com/r9s9/docforge-toolkit), together
+with this plugin's checks, eval cases and developer notes, so this repository
+holds only what the plugin needs.
 
 ## Links
 

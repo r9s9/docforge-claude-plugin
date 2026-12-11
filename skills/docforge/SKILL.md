@@ -107,11 +107,14 @@ themselves. Install nothing else, and no other version.
 
 - **Chat:**
   - **Attachments** are in the uploads folder, usually
-    `/mnt/user-data/uploads`. If they aren't there, find them with:
+    `/mnt/user-data/uploads`. If they aren't there, look only under `/mnt`:
 
     ```bash
-    find / \( -path /proc -o -path /sys \) -prune -o \( -name '*.docx' -o -name '*.zip' \) -mmin -720 -print 2>/dev/null | head -20
+    find /mnt -maxdepth 4 \( -name '*.docx' -o -name '*.zip' \) 2>/dev/null | head -20
     ```
+
+    If that finds nothing, ask the person to attach the file again. Don't
+    search anywhere else.
 
   - **Work** in a scratch folder.
   - **Deliver files** in the outputs folder, usually
